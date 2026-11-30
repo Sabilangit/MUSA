@@ -1,17 +1,52 @@
-# flutter_application_1
+# MUSA
 
-A new Flutter project.
+MUSA (Media Uang yang Bersuara) is an Android application built to help children with disabilities learn about Indonesian currency through visual and audio support.
 
-## Getting Started
+The app covers three main activities: recognizing money, learning about transactions, and requesting money. It was built with Flutter and can be used offline.
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- **Learn Money** — View Indonesian currency denominations with visual and audio references.
+- **Transactions** — Learn how money is used in everyday transactions.
+- **Request Money** — A simple way to communicate the need for money.
+- **Swipe Navigation** — Move between currency denominations using swipe gestures.
+- **Audio Playback** — Listen to audio for each activity.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Built With
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter
+- Dart
+- Material Design 3
+- audioplayers
+
+## Run Locally
+
+```bash
+git clone <REPOSITORY_URL>
+cd <PROJECT_FOLDER>
+flutter pub get
+flutter run
+```
+
+To build the release APK:
+
+```bash
+flutter build apk --release
+```
+
+The APK will be generated at:
+
+```text
+build/app/outputs/flutter-apk/app-release.apk
+```
+
+## Developer
+
+**Sabil Ahmad**  
+Information Technology Student, UIN Antasari Banjarmasin.
+
+Developed as a commissioned application based on the client's requirements. My work included application development, UI implementation, and audio integration.
+
+## Status
+
+Completed.
